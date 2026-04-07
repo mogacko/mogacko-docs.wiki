@@ -18,6 +18,8 @@
 | 플랫폼 | Web (PWA) / 모바일 반응형 |
 
 ---
+[mogacko.pdf](https://github.com/user-attachments/files/26529438/mogacko.pdf)
+
 
 ## 2. 프로젝트 배경 및 목적
 
