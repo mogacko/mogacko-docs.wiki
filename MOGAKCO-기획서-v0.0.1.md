@@ -196,5 +196,6 @@
 
 본 문서는 아이디어 발산 단계의 초기 기획서이다. 향후 기능별 우선순위를 반영한 Phase 구분과 요구사항 정의서(v0.1.0)를 수립할 예정이다.
 
-### 10.1 예시 UI MVP
-[mogacko.pdf](https://github.com/user-attachments/files/26529438/mogacko.pdf)
+## 10. 예시 UI MVP
+
+### 파일 링크: [mogacko.pdf](https://github.com/user-attachments/files/26529438/mogacko.pdf)
