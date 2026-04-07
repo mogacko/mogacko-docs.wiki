@@ -6,6 +6,6 @@
 <summary> 기획 </summary>
 <div markdown="1">
 
-- [[MOGAKCO 기획서 v0.0.1|v0.0.1]]
+- [[MOGAKCO 기획서 v0.0.1|MOGAKCO 기획서 v0.0.1]]
 
 </details>
